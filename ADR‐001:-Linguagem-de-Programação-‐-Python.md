@@ -1,12 +1,13 @@
-Status: Accepted
+## Status: 
+Accepted
 
-Context:
+## Context:
 O projeto requer uma linguagem acessível, de rápida prototipação e com forte suporte a bibliotecas modernas para web, testes e banco de dados.
 
-Decision:
+## Decision:
 Utilizar Python como linguagem principal do projeto.
 
-Consequences:
+##Consequences:
 
 Equipe já tem domínio prévio.
 
