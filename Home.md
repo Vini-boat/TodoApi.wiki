@@ -8,6 +8,6 @@ Welcome to the TodoApi wiki!
 - [ADR-004: Documentação Automática com Swagger](./ADR-004)
 - [ADR-005: Uso de Ferramentas Nativas e Banco de Dados SQLite](./ADR-005)
 - [ADR-006: Testes Automatizados com Pytest](./ADR-006)
-- [](./ADR-007)
-- [](./ADR-008)
+- [ADR-007: Segurança: Hashing de Senhas e OAuth2 com Escopos](./ADR-007)
+- [ADR-008: Cobertura de Testes Automatizados](./ADR-008)
 
