@@ -1,0 +1,1 @@
+Architecture Decision Records (ADRs) são documentos curtos que registram decisões arquiteturais importantes de um projeto de software.
