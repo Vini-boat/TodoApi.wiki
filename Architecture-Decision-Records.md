@@ -10,5 +10,5 @@ Architecture Decision Records (ADRs) são documentos curtos que registram decis�
 - [ADR-006: Testes Automatizados com Pytest](./ADR-006)
 - [ADR-007: Segurança: Hashing de Senhas e OAuth2 com Escopos](./ADR-007)
 - [ADR-008: Cobertura de Testes Automatizados](./ADR-008)
-- [ADR-009: Cobertura de Testes Automatizados](./ADR-008)
-- [ADR-0010: Cobertura de Testes Automatizados](./ADR-008)
+- [ADR-009: Comentários em Tarefas (Sub-recursos aninhados)](./ADR-009)
+- [ADR-0010: Filtro Avançado de Tarefas](./ADR-0010)
