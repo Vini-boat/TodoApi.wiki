@@ -13,7 +13,7 @@ Foi utilizada a linguagem **Python** com o framework **FastAPI**, integrando **S
 
 ### [Architecture Decision Records](./Architecture%20Decision%20Records)
 
-### [Referência da API](https://todo-jgts.readme.io/update/reference)
+### [Referência da API](https://todoapi-vini-boat.readme.io/reference)
 
 ### Diagrama Entidade Relacionamento
 ![Diagrama ER](https://github.com/user-attachments/assets/e89c46b4-ef4d-4a05-8f55-294ab547cf43)
