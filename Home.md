@@ -23,5 +23,4 @@ Foi utilizada a linguagem **Python** com o framework **FastAPI**, integrando **S
    `http://localhost:8000/docs`
 
 # Sumario
-- [Architecture Decision Records](./Architecture Decision Records)
-
+[Architecture Decision Records](./Architecture Decision Records)
