@@ -23,5 +23,5 @@ Foi utilizada a linguagem **Python** com o framework **FastAPI**, integrando **S
    `http://localhost:8000/docs`
 
 # Sumario
-https://github.com/Vini-boat/TodoApi/wiki/Architecture-Decision-Records#sumario
+- [Architecture Decision Records](./ADRs)v
 
