@@ -22,4 +22,4 @@ Foi utilizada a linguagem **Python** com o framework **FastAPI**, integrando **S
 5. Acesse a documentação em
    `http://localhost:8000/docs`
 
-## [Architecture Decision Records](./Architecture Decision Records)
+## [Architecture Decision Records](./Architecture%20Decision%20Records)
