@@ -12,3 +12,6 @@ Architecture Decision Records (ADRs) são documentos curtos que registram decis�
 - [ADR-008: Cobertura de Testes Automatizados](./ADR-008)
 - [ADR-009: Comentários em Tarefas (Sub-recursos aninhados)](./ADR-009)
 - [ADR-010: Filtro Avançado de Tarefas](./ADR-010)
+
+
+- [Architecture Decision Records](./Architecture Decision Records)
