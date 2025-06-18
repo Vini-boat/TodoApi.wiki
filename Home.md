@@ -1,7 +1,3 @@
-Claro! Aqui está uma versão resumida, clara e objetiva da introdução do trabalho:
-
----
-
 ## 📌 Visão Geral
 
 Este projeto consiste no desenvolvimento de uma **API para Gestão de Tarefas Colaborativas**, permitindo que usuários criem, editem, atribuam, comentem e concluam tarefas. A aplicação segue a **arquitetura MVC**, garantindo organização e desacoplamento entre camadas.
